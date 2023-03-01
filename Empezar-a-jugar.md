@@ -9,6 +9,7 @@
   5. [![ayuda.png](https://i.postimg.cc/g2Wf3tTD/ayuda.png)](https://postimg.cc/GHX7CKr8)
   6. Al darle a "Jugar" se habilitarán los botones
   7. [![jugar.png](https://i.postimg.cc/QC6HcWXg/jugar.png)](https://postimg.cc/q63JTq6g)
+  8. En la siguiente hoja se explicará el Gameplay.
   
 
 
