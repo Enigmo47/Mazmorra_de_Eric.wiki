@@ -1,1 +1,5 @@
-Welcome to the Mazmorra_de_Eric wiki!
+# Bienvenido seas aventurero a esta mazmorra. 
+
+***
+
+## En ella te enbarcarás en una gran aventura, teniendo que derrotar a monstruos, responder acertijos de sabios y mucho más...
