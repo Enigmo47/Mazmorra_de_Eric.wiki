@@ -12,8 +12,8 @@
 
 -Una vez descargado 
 
->       Solo ejecuta la clase MDE.py o Mazmorra_de_Eric.py en caso de querer ver la interfaz gráfica sin funcionamiento
->       En caso contrario deberás ejecutar la clase Mazmorra_de_Eric_main.py, la cual contiene el funcionamiento del juego
+>       Solo ejecute la clase MDE.py o Mazmorra_de_Eric.py en caso de querer ver la interfaz gráfica sin funcionamiento
+>       En caso contrario deberá ejecutar la clase Mazmorra_de_Eric_main.py, la cual contiene el funcionamiento del juego
 
 
 
