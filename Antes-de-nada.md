@@ -1,19 +1,25 @@
 # Antes de jugar!!
 
--Requisitos:
+-Requisitos de Software:
 
-     * Visual Studio Code (Mínimo) 
      * Anaconda 
      * Tener PyQt6 instalado en el dispositivo
 
-* Puede seguir la instalación de Visual Studio Code con esta [guía](https://www.youtube.com/watch?v=7Xpohi_LvIk&ab_channel=TecnoHobbies)
-* Puede seguir la instalación de Anaconda con esta [guía](https://www.youtube.com/watch?v=8-xIgPJpE_A&ab_channel=ThePyCoachenEspa%C3%B1ol)
-* Puede seguir la instalación de Anaconda con esta [guía](https://www.youtube.com/watch?v=NU3DQwMKz00&ab_channel=CodeFirstwithHala)
+-Recomendaciones de Hardware:
+
+     * Procesador:  Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz   3.40 GHz
+     * RAM: 16,0 GB
+
+* Puede seguir la instalación de Anaconda con esta [guía](https://www.youtube.com/watch?v=Bn4SthJ2Cow&ab_channel=ProgramacionFree)
+* Puede seguir la instalación de PyQt6 con esta [guía](https://www.youtube.com/watch?v=BdfasWYX5nE&ab_channel=AmitThinks)
 
 -Una vez descargado 
 
->       Solo ejecute la clase MDE.py o Mazmorra_de_Eric.py en caso de querer ver la interfaz gráfica sin funcionamiento
+>       Ejecute la clase MDE.py o Mazmorra_de_Eric.py en caso de querer ver la interfaz gráfica sin funcionamiento
 >       En caso contrario deberá ejecutar la clase Mazmorra_de_Eric_main.py, la cual contiene el funcionamiento del juego
+>       La forma de ejecutarlo es (dentro de la terminal de Anaconda y con el entorno correspondiente y Python actualizado)
+>       ejecutamos "python Mazmorra_de_eric_main" o "python Mazmorra_de_Eric.py"
+
 
 
 
