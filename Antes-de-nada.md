@@ -15,10 +15,10 @@
 
 -Una vez descargado 
 
->       Ejecute la clase MDE.py o Mazmorra_de_Eric.py en caso de querer ver la interfaz gráfica sin funcionamiento
->       En caso contrario deberá ejecutar la clase Mazmorra_de_Eric_main.py, la cual contiene el funcionamiento del juego
->       La forma de ejecutarlo es (dentro de la terminal de Anaconda y con el entorno correspondiente y Python actualizado)
->       ejecutamos "python Mazmorra_de_eric_main" o "python Mazmorra_de_Eric.py"
+> Ejecute la clase MDE.py o Mazmorra_de_Eric.py en caso de querer ver la interfaz gráfica sin funcionamiento
+> En caso contrario deberá ejecutar la clase Mazmorra_de_Eric_main.py, la cual contiene el funcionamiento del juego
+> La forma de ejecutarlo es (dentro de la terminal de Anaconda y con el entorno correspondiente y Python actualizado)
+> ejecutamos "python Mazmorra_de_eric_main" o "python Mazmorra_de_Eric.py"
 
 
 
